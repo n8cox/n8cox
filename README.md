@@ -2,7 +2,7 @@
 
 **AI game designer & systems designer** · West Point, Virginia
 
-I write the spec; AI and I build it. Seven years in game development (Electronic Arts, Nihilistic Software, PlayFirst) with credits on Medal of Honor: Airborne, Call of Duty: Black Ops Declassified and Resistance: Burning Skies, and 20 years of writing the design docs, specs and SOPs that teams build from. Today I build games and tools with AI coding agents (Claude Code) from specs I write.
+I write the spec; AI and I build it. A decade in game development (2003 to 2013: university projects, a Rainbow Studios internship and Tulga Games, then Electronic Arts, Nihilistic Software and PlayFirst) with credits on Medal of Honor: Airborne, Call of Duty: Black Ops Declassified and Resistance: Burning Skies, and 20 years of writing the design docs, specs and SOPs that teams build from. Today I build games and tools with AI coding agents (Claude Code) from specs I write.
 
 **Portfolio:** [n8cox.github.io](https://n8cox.github.io/) · **Resume:** [PDF](https://n8cox.github.io/resume.pdf) · **Writing:** [Substack](https://n8cox.substack.com) · **LinkedIn:** [nathantoddcox](https://www.linkedin.com/in/nathantoddcox) · **Game credits:** [MobyGames](https://www.mobygames.com/person/286223/nathan-t-cox/)
 
